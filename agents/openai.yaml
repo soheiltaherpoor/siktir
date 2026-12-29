@@ -1,0 +1,4 @@
+interface:
+  display_name: "Siktir"
+  short_description: "Finish scoped tasks with fewer interruptions"
+  default_prompt: "Use $siktir to finish the current task, verify the outcome and respond in my language."
