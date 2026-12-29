@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siktir-skill"
+version = "2.0.0"
+description = "Finish scoped tasks with fewer interruptions in English or Persian"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+siktir = "siktir_skill.scripts.siktir:main"
+
+[tool.setuptools]
+packages = ["siktir_skill", "siktir_skill.scripts"]
+package-dir = {siktir_skill = "."}
+
+[tool.setuptools.package-data]
+siktir_skill = ["SKILL.md"]
